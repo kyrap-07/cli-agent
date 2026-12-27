@@ -16,6 +16,9 @@
     "everything-http": {
       "url": "http://127.0.0.1:3001/mcp"
     },
+    "x402-gateway": {
+      "url": "http://127.0.0.1:3002/mcp"
+    },
     "github-remote": {
       "url": "https://api.githubcopilot.com/mcp/",
       "headers": {
