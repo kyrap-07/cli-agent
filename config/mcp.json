@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "everything": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-everything@2.5.0"]
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem@2.5.0",
+        "--read-only",
+        "${CLI_AGENT_PROJECTS_DIR}"
+      ]
+    },
+    "everything-http": {
+      "url": "http://127.0.0.1:3001/mcp"
+    },
+    "github-remote": {
+      "url": "https://api.githubcopilot.com/mcp/",
+      "headers": {
+        "Authorization": "Bearer ${GITHUB_TOKEN}"
+      }
+    }
+  }
+}

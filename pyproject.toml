@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cli-agent"
+version = "0.6.0"
+description = "CLI-first AI assistant built on raw HTTP APIs and MCP JSON-RPC (no frameworks)"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "httpx>=0.28",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+docs = [
+    "pypdf>=5.0",
+    "python-docx>=1.1",
+    "openpyxl>=3.1",
+    "beautifulsoup4>=4.12",
+]
+test = ["pytest>=9.0"]
+
+[project.scripts]
+cli-agent = "main:main"
+
+[tool.setuptools]
+py-modules = ["main"]
+packages = ["agent", "agent.tools"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
